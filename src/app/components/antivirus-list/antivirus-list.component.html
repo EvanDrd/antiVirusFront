@@ -1,0 +1,13 @@
+<h2 class="title">🛡️ Nos Antivirus</h2>
+
+<div class="grid-container">
+  <div class="antivirus-card" *ngFor="let antivirus of antivirusList">
+    <h3>{{ antivirus.name }}</h3>
+    <p><strong>Description:</strong> {{ antivirus.description }}</p>
+    <p><strong>Fonctionnalités:</strong> {{ antivirus.features }}</p>
+    <p><strong>Prix:</strong> {{ antivirus.price }}€</p>
+    <button class="buy-btn" (click)="addToCart(antivirus)">Ajouter au panier</button>
+  </div>
+
+</div>
+

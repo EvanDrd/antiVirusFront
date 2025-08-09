@@ -1,0 +1,42 @@
+<mat-toolbar class="navbar">
+  <button mat-icon-button (click)="toggleSidebar()" class="burger-menu">
+    <mat-icon>menu</mat-icon>
+    <span *ngIf="cartItemCount > 0" class="cart-badge burger-badge"></span>
+  </button>
+  <span class="logo">🛡️ Anti-Virus Project</span>
+  <span class="spacer"></span>
+  <nav class="nav-links">
+    <a mat-button routerLink="/" class="nav-link">
+      <mat-icon>home</mat-icon> Accueil
+    </a>
+    <a mat-button routerLink="/offres" class="nav-link">
+      <mat-icon>shopping_cart</mat-icon> Offres
+    </a>
+    <a mat-button routerLink="/panier" class="nav-link">
+      <mat-icon>shopping_basket</mat-icon> Panier
+      <span *ngIf="cartItemCount > 0" class="cart-badge">{{ cartItemCount }}</span>
+    </a>
+  </nav>
+</mat-toolbar>
+
+<!-- Sidebar -->
+<div class="sidenav-container">
+  <div class="sidenav">
+    <button mat-icon-button (click)="closeSidebar()" class="close-button">
+      <mat-icon>close</mat-icon>
+    </button>
+    <nav>
+      <a mat-button routerLink="/" (click)="closeSidebar()">
+        <mat-icon>home</mat-icon> Accueil
+      </a>
+      <a mat-button routerLink="/offres" (click)="closeSidebar()">
+        <mat-icon>shopping_cart</mat-icon> Offres
+      </a>
+      <a mat-button routerLink="/panier" (click)="closeSidebar()">
+        <mat-icon>shopping_basket</mat-icon> Panier
+        <span *ngIf="cartItemCount > 0" class="cart-badge">{{ cartItemCount }}</span>
+      </a>
+    </nav>
+  </div>
+</div>
+

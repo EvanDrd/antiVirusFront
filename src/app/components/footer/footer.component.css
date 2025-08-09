@@ -1,0 +1,61 @@
+.footer {
+  background: #1e3c72;
+  color: white;
+  padding: 12px 0;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* ✅ Conteneur du footer */
+.footer-container {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+/* ✅ Liste des liens */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* ✅ Liens */
+.footer-links li {
+  display: inline;
+}
+
+.footer-links li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+  font-size: 13px;
+}
+
+.footer-links li a:hover {
+  text-decoration: underline;
+}
+
+/* ✅ Bas du footer */
+.footer-bottom {
+  font-size: 11px;
+  padding-top: 5px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* ✅ Responsive pour tablette et mobile */
+@media screen and (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    text-align: center;
+  }
+}

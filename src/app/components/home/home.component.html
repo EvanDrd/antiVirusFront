@@ -1,0 +1,52 @@
+<div class="home-container">
+  <h1 class="title">🛡️ Bienvenue sur Anti-Virus Project</h1>
+  <p class="intro">
+    Protégez vos données, vos transactions et votre vie numérique avec une solution de sécurité complète et efficace.
+  </p>
+
+  <h2 class="subtitle">🔥 Pourquoi avoir un antivirus ?</h2>
+  <p class="text">
+    Aujourd’hui, les menaces en ligne sont omniprésentes : virus, ransomwares, phishing...
+    Sans protection adéquate, vos données personnelles et professionnelles sont vulnérables.
+  </p>
+
+  <h2 class="subtitle">🎯 Nos Offres</h2>
+  <div class="offers">
+    <div class="offer-card">
+      <h3>🥉 Essentiel</h3>
+      <p>Protection basique contre virus et malwares</p>
+      <strong>30€</strong>
+    </div>
+    <div class="offer-card">
+      <h3>🥈 Avancé</h3>
+      <p>Protection renforcée + anti-phishing</p>
+      <strong>50€</strong>
+    </div>
+    <div class="offer-card">
+      <h3>🥇 Premium</h3>
+      <p>Protection complète + VPN + sécurité bancaire</p>
+      <strong>75€</strong>
+    </div>
+  </div>
+
+  <h2 class="subtitle">📊 Nos statistiques</h2>
+  <div class="stats">
+    <div class="stat-card" *ngFor="let stat of statistics">
+      <mat-icon>{{ stat.icon }}</mat-icon>
+      <p class="stat-label">{{ stat.label }}</p>
+      <p class="stat-desc">{{ stat.description }}</p>
+    </div>
+  </div>
+
+  <h2 class="subtitle">💬 Avis de nos clients</h2>
+  <div class="testimonials">
+    <div class="testimonial-card" *ngFor="let review of testimonials">
+      <p class="testimonial-text">"{{ review.text }}"</p>
+      <p class="testimonial-author">— {{ review.name }}</p>
+    </div>
+  </div>
+
+  <div class="cta">
+    <button class="cta-button" routerLink="/offres">Découvrir nos offres</button>
+  </div>
+</div>

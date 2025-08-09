@@ -1,0 +1,18 @@
+<h2 class="title">🛒 Mon Panier</h2>
+
+<div class="cart-container">
+  <div class="cart-card">
+    <h3>Produits dans votre panier</h3>
+    <ul>
+      <li *ngFor="let antivirus of cart; let i = index">
+        <span><strong>{{ antivirus.name }}</strong> - {{ antivirus.price }}€</span>
+        <button class="delete-btn" (click)="removeFromCart(i)">
+          🗑️
+        </button>
+      </li>
+    </ul>
+    <p class="total"><strong>Total : {{ getTotalPrice() }}€</strong></p>
+    <button class="clear-btn" (click)="clearCart()">Vider le panier</button>
+    <button class="pay-btn" (click)="pay()" [disabled]="cart.length === 0">Payer</button>
+  </div>
+</div>
